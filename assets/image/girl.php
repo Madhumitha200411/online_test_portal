@@ -1,0 +1,1 @@
+c:\Users\yenug\Downloads\girl.png
